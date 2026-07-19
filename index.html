@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saad Shoaib — AI &amp; Automation Engineer · Voice Agents · LLM Pipelines</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="%23f4f4f4"/><text x="32" y="43" font-family="Arial,sans-serif" font-size="30" font-weight="600" text-anchor="middle" fill="%230e0e0e">ss</text></svg>'>
+<meta name="description" content="Portfolio of Saad Shoaib — AI voice agents, real-time trading pipelines, and multi-agent automation systems. Six AI systems with real numbers, across the US, UAE, and Pakistan.">
+<meta name="theme-color" content="#0f0f0d">
+<meta property="og:title" content="Saad Shoaib — AI & Automation Engineer">
+<meta property="og:description" content="AI voice agents, trading pipelines & multi-agent systems. An indexed archive of six AI systems with real numbers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f0f0d;
+    --bg-alt: #151512;
+    --ink: #f2efe8;
+    --ink-soft: #c6c0b4;
+    --ink-mute: #837e72;
+    --line: #4a463e;
+    --line-soft: #2a2823;
+    --accent: #f05423;
+    --accent-soft: rgba(240, 84, 35, 0.35);
+    --gold: #e0a44c;
+    --green: #6fa08b;
+    --teal: #3f6f6a;
+    --paper: #191916;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  section[id], article[id] { scroll-margin-top: 90px; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter Tight', -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(ellipse 900px 500px at 85% -5%, rgba(240, 84, 35, 0.14), transparent 60%),
+      radial-gradient(ellipse 700px 450px at -5% 30%, rgba(63, 111, 106, 0.16), transparent 60%),
+      radial-gradient(ellipse 900px 500px at 55% 105%, rgba(42, 77, 69, 0.20), transparent 65%);
+    background-attachment: fixed;
+  }
+  /* film grain over everything, like the reference */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  .container { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
+
+  ::selection { background: var(--accent-soft); }
+
+  /* ─── HEADER ─── */
+  header {
+    border-bottom: 1px solid var(--line);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+    background: rgba(15, 15, 13, 0.85);
+  }
+  .header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .logo {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 22px;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .logo .dot { color: var(--accent); }
+  .header-nav {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+  .header-nav a {
+    margin-left: 24px;
+    color: var(--ink-mute);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .header-nav a:hover { color: var(--accent); }
+
+  /* ─── HERO ─── */
+  .hero {
+    padding: 110px 0 72px;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: -15%;
+    background:
+      radial-gradient(ellipse 55% 45% at 78% 18%, rgba(240, 84, 35, 0.30), transparent 65%),
+      radial-gradient(ellipse 45% 40% at 58% 42%, rgba(224, 164, 76, 0.14), transparent 60%),
+      radial-gradient(ellipse 65% 55% at 12% 85%, rgba(63, 111, 106, 0.32), transparent 65%),
+      radial-gradient(ellipse 50% 45% at 40% 110%, rgba(42, 77, 69, 0.30), transparent 60%);
+    filter: blur(48px);
+    pointer-events: none;
+  }
+  .hero .container { position: relative; z-index: 1; }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .eyebrow::before {
+    content: '';
+    width: 32px;
+    height: 1px;
+    background: var(--accent);
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: clamp(44px, 7.4vw, 92px);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    margin-bottom: 32px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--accent);
+  }
+  .hero-deck {
+    font-family: 'Fraunces', serif;
+    font-size: 21px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+    max-width: 740px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.7fr 0.9fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .hero-figure { margin: 0; position: relative; max-width: 340px; justify-self: end; }
+  .hero-figure::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--line-soft);
+    border-radius: 4px;
+    z-index: 0;
+  }
+  .hero-figure img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 52% 18%;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    filter: saturate(0.94) contrast(1.03) brightness(0.98);
+    z-index: 1;
+  }
+  .hero-figure figcaption {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink-mute);
+  }
+  .hero-figure figcaption b { color: var(--accent); font-weight: 500; }
+  .hero-roles {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .role-chip {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 7px 14px;
+    border: 1px solid var(--line-soft);
+    border-radius: 100px;
+    color: var(--ink-soft);
+    background: var(--paper);
+  }
+  .hero-meta {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 32px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line-soft);
+  }
+  .meta-item .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--ink-mute);
+    margin-bottom: 8px;
+  }
+  .meta-item .value {
+    font-family: 'Fraunces', serif;
+    font-size: 26px;
+    color: var(--ink);
+  }
+  .meta-item .value small {
+    font-size: 14px;
+    color: var(--ink-mute);
+    font-family: 'Inter Tight', sans-serif;
+  }
+
+  /* ─── TOC ─── */
+  .toc { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  .toc-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--ink-mute);
+    margin-bottom: 24px;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    border-top: 1px solid var(--line-soft);
+  }
+  .toc-item {
+    padding: 20px 8px 20px 0;
+    border-bottom: 1px solid var(--line-soft);
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+    color: var(--ink);
+    transition: background 0.2s, padding 0.2s;
+  }
+  .toc-item:hover { background: var(--bg-alt); padding-left: 12px; }
+  .toc-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    min-width: 32px;
+    padding-top: 4px;
+  }
+  .toc-text { font-family: 'Fraunces', serif; font-size: 17px; font-weight: 500; }
+  .toc-text small {
+    display: block;
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 13px;
+    color: var(--ink-mute);
+    font-weight: 400;
+    margin-top: 4px;
+  }
+
+  /* ─── CHAPTERS ─── */
+  section.chapter { padding: 96px 0; border-bottom: 1px solid var(--line); }
+  section.chapter.alt { background: var(--bg-alt); }
+  .chapter-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .chapter-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: clamp(34px, 5vw, 56px);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    margin-bottom: 20px;
+  }
+  .chapter-title em { font-style: italic; color: var(--accent); }
+  .chapter-deck {
+    font-family: 'Fraunces', serif;
+    font-size: 19px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+    max-width: 720px;
+    margin-bottom: 24px;
+  }
+
+  /* ─── PROJECT BLOCKS ─── */
+  .project {
+    margin-top: 56px;
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    border-radius: 4px;
+    padding: 40px;
+    transition: border-color 0.25s;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.6s ease, transform 0.6s ease, border-color 0.25s;
+  }
+  .project.visible { opacity: 1; transform: none; }
+  .project:hover { border-color: var(--accent); }
+  .proj-head {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .proj-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    padding-top: 8px;
+    min-width: 44px;
+  }
+  .proj-title-wrap { flex: 1; min-width: 260px; }
+  .proj-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 27px;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+  }
+  .proj-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-mute);
+    margin-top: 8px;
+  }
+  .proj-meta b { color: var(--gold); font-weight: 500; }
+  .proj-roles { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 6px; }
+  .proj-roles span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 5px 10px;
+    background: var(--bg-alt);
+    border: 1px solid var(--line-soft);
+    border-radius: 100px;
+    color: var(--ink-soft);
+    white-space: nowrap;
+  }
+  .proj-desc {
+    color: var(--ink-soft);
+    max-width: 760px;
+    margin-bottom: 18px;
+  }
+  .proj-desc strong { color: var(--ink); }
+  .proj-points {
+    list-style: none;
+    max-width: 780px;
+    margin-bottom: 8px;
+  }
+  .proj-points li {
+    padding: 9px 0 9px 26px;
+    position: relative;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    border-bottom: 1px dashed var(--line-soft);
+  }
+  .proj-points li:last-child { border-bottom: none; }
+  .proj-points li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+  }
+  .proj-points strong { color: var(--ink); font-weight: 600; }
+
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    background: var(--line-soft);
+    border: 1px solid var(--line-soft);
+    margin: 22px 0;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .stat { background: var(--bg); padding: 16px 18px; }
+  .stat-value {
+    font-family: 'Fraunces', serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--accent);
+    line-height: 1.1;
+  }
+  .stat-label {
+    font-size: 12px;
+    color: var(--ink-mute);
+    margin-top: 4px;
+    line-height: 1.35;
+  }
+
+  .stack-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+  .stack-tags span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    padding: 4px 10px;
+    background: var(--bg);
+    border: 1px solid var(--line-soft);
+    border-radius: 3px;
+    color: var(--ink-soft);
+  }
+
+  .badge {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 4px 10px;
+    border-radius: 100px;
+    margin-left: 10px;
+    vertical-align: middle;
+  }
+  .badge.shipped { background: rgba(111,160,139,0.12); color: var(--green); border: 1px solid rgba(111,160,139,0.35); }
+  .badge.scoped { background: rgba(224,164,76,0.12); color: var(--gold); border: 1px solid rgba(224,164,76,0.35); }
+  .badge.venture { background: rgba(240,84,35,0.1); color: var(--accent); border: 1px solid rgba(240,84,35,0.35); }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: none; }
+  }
+  .hero .eyebrow { animation: fadeUp 0.7s 0.05s both; }
+  .hero h1 { animation: fadeUp 0.8s 0.15s both; }
+  .hero-deck { animation: fadeUp 0.8s 0.3s both; }
+  .hero-roles { animation: fadeUp 0.8s 0.45s both; }
+  .hero-figure { animation: fadeUp 0.9s 0.35s both; }
+  .hero-meta { animation: fadeUp 0.9s 0.6s both; }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ─── POSITIONING MAP (Chapter 00) ─── */
+  .quad-wrap {
+    margin: 48px 0 0;
+    padding: 40px;
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    border-radius: 4px;
+  }
+  .quad-svg { width: 100%; height: auto; display: block; }
+  .quad-svg .axis { stroke: var(--line); stroke-width: 1.2; }
+  .quad-svg .gridline { stroke: #26241f; stroke-width: 1; }
+  .quad-svg .axis-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    fill: var(--ink-soft);
+  }
+  .quad-svg .quad-hint {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    fill: var(--ink-mute);
+  }
+  .quad-svg .dot-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 18px;
+    fill: var(--ink);
+  }
+  .quad-svg .dot-title.hot { fill: var(--accent); letter-spacing: 0.04em; }
+  .quad-svg .dot-caption {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 11.5px;
+    fill: var(--ink-soft);
+  }
+  .quad-dot {
+    opacity: 0;
+    transform: scale(0.5);
+    transform-origin: center;
+    transform-box: fill-box;
+    transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.3, 1.25);
+    cursor: pointer;
+  }
+  .quad-dot.visible { opacity: 1; transform: scale(1); }
+  .quad-svg a:nth-of-type(1) .quad-dot { transition-delay: 0.05s; }
+  .quad-svg a:nth-of-type(2) .quad-dot { transition-delay: 0.18s; }
+  .quad-svg a:nth-of-type(3) .quad-dot { transition-delay: 0.31s; }
+  .quad-svg a:nth-of-type(4) .quad-dot { transition-delay: 0.44s; }
+  .quad-svg a:nth-of-type(5) .quad-dot { transition-delay: 0.57s; }
+  @keyframes haloPulse {
+    0%, 100% { transform: scale(1); opacity: 0.55; }
+    50% { transform: scale(1.14); opacity: 0.3; }
+  }
+  .quad-dot .halo {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: haloPulse 3.4s ease-in-out infinite;
+  }
+  .quad-dot .core { transform-origin: center; transform-box: fill-box; transition: transform 0.25s; }
+  .quad-dot:hover .core { transform: scale(1.25); }
+  .quad-legend {
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px 24px;
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+  .quad-legend a {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: var(--ink-soft);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .quad-legend a:hover { color: var(--accent); }
+  .legend-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+
+  /* ─── BIG NUMBERS BAND ─── */
+  .bignum-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 32px 40px;
+    margin-top: 64px;
+  }
+  .bignum { border-top: 1px solid var(--line); padding-top: 20px; }
+  .bignum .n {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: clamp(44px, 5vw, 64px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .bignum .n em { font-style: normal; color: var(--accent); }
+  .bignum .l {
+    margin-top: 10px;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+    max-width: 260px;
+  }
+  .bignum .src {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink-mute);
+    margin-top: 8px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero .eyebrow, .hero h1, .hero-deck, .hero-roles, .hero-figure, .hero-meta { animation: none; }
+    .reveal, .project { opacity: 1; transform: none; transition: none; }
+    .quad-dot { opacity: 1; transform: none; transition: none; }
+    .quad-dot .halo { animation: none; }
+  }
+
+  /* ─── ABOUT / CONTACT ─── */
+  .about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 48px;
+  }
+  .about-card {
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    padding: 28px;
+    border-radius: 4px;
+  }
+  .about-card h4 {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .about-card p { font-size: 14px; color: var(--ink-soft); }
+
+  .contact { padding: 110px 0; text-align: left; }
+  .contact h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: clamp(38px, 6vw, 72px);
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+    margin-bottom: 28px;
+  }
+  .contact h2 em { font-style: italic; color: var(--accent); font-weight: 300; }
+  .contact-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+  .contact-links a {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 14px 26px;
+    border: 1px solid var(--line);
+    border-radius: 100px;
+    color: var(--ink);
+    transition: all 0.2s;
+  }
+  .contact-links a:hover { background: var(--ink); color: var(--bg); }
+  .contact-links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .contact-links a.primary:hover { background: var(--ink); border-color: var(--ink); }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink-mute);
+  }
+  .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+    .hero-figure { max-width: 400px; }
+  }
+
+  @media (max-width: 640px) {
+    .project { padding: 26px 20px; }
+    .proj-num { min-width: auto; }
+    section.chapter { padding: 64px 0; }
+    .hero { padding: 72px 0 56px; }
+    header { position: static; padding: 16px 0; }
+    section[id], article[id] { scroll-margin-top: 16px; }
+    .header-nav { display: flex; flex-wrap: wrap; gap: 12px 0; }
+    .header-nav a { margin-left: 0; margin-right: 18px; font-size: 10px; }
+  }
+
+  /* ── StockBot live dashboard embed (ported from case study) ── */
+  .sb-embed { margin: 30px 0 8px; }
+  .sb-embed-label {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--ink); background: var(--bg-alt);
+    border: 1px solid var(--line-soft); border-radius: 100px;
+    padding: 7px 14px; margin-bottom: 14px;
+  }
+  .dash-window { background: #131318; border: 1px solid var(--line); border-radius: 10px; padding: 14px; font-size: 12px; color: #cfcfd6; overflow: hidden; }
+  .dash-top { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+  .dash-search { flex: 1; min-width: 160px; background: #1d1d24; border: 1px solid #2b2b34; border-radius: 7px; padding: 7px 10px; color: #8a8a94; }
+  .dash-filter { background: #1d1d24; border: 1px solid #2b2b34; border-radius: 7px; padding: 7px 10px; color: #a8a8b2; white-space: nowrap; }
+  .dash-count { font-size: 11px; color: #8a8a94; margin-bottom: 8px; }
+  .dash-count b { color: #fff; }
+  .dash-head, .dash-row { display: grid; grid-template-columns: 62px 88px 1fr 76px 92px 76px; gap: 10px; align-items: center; padding: 7px 8px; }
+  .dash-head { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.1em; color: #6f6f7a; border-bottom: 1px solid #26262e; }
+  .dash-row { border-bottom: 1px solid #1e1e26; border-left: 3px solid transparent; animation: sbRowIn 0.45s ease; overflow: hidden; }
+  .dash-row.proceed { border-left-color: #3fd68c; }
+  .dash-row.drop { border-left-color: #ff5b5b; }
+  .dash-row.pend { border-left-color: #e8c341; }
+  @keyframes sbRowIn { from { opacity: 0; transform: translateY(-6px); } }
+  .dash-row .time { color: #9a9aa4; font-size: 10px; line-height: 1.3; }
+  .dash-row .title { color: #eeeef2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11.5px; }
+  .sbadge { font-size: 9.5px; padding: 3px 7px; border-radius: 5px; white-space: nowrap; display: inline-block; font-family: 'Inter Tight', sans-serif; }
+  .b-src { background: rgba(63, 214, 140, 0.13); color: #55e09d; }
+  .b-fin { background: rgba(232, 150, 62, 0.15); color: #edaa63; }
+  .b-ph { background: rgba(90, 150, 255, 0.15); color: #7fb0ff; }
+  .b-pa { background: rgba(160, 110, 255, 0.16); color: #bb96ff; }
+  .b-fda { background: rgba(66, 209, 200, 0.14); color: #64dfd7; }
+  .b-oth { background: rgba(160, 160, 172, 0.14); color: #a8a8b2; }
+  .b-pos { background: rgba(63, 214, 140, 0.13); color: #55e09d; }
+  .b-neu { background: rgba(232, 195, 65, 0.13); color: #e8c341; }
+  .b-go { background: rgba(63, 214, 140, 0.15); color: #55e09d; font-weight: 600; }
+  .b-no { background: rgba(255, 91, 91, 0.14); color: #ff7676; font-weight: 600; }
+  .sb-embed-cap { font-size: 11px; color: var(--ink-mute); margin-top: 12px; max-width: 640px; line-height: 1.5; }
+  @media (max-width: 640px) {
+    .dash-head, .dash-row { grid-template-columns: 56px 1fr 72px 70px; }
+    .dash-head span:nth-child(2), .dash-row .src { display: none; }
+    .dash-head span:nth-child(4), .dash-row .evt { display: none; }
+  }
+
+  /* ── AI Dialer live ops dashboard embed ── */
+  .dl-embed { margin: 30px 0 8px; }
+  .dl-embed-label {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--ink); background: var(--bg-alt);
+    border: 1px solid var(--line-soft); border-radius: 100px;
+    padding: 7px 14px; margin-bottom: 14px;
+  }
+  .dl-window { background: #131318; border: 1px solid var(--line); border-radius: 10px; padding: 16px; overflow: hidden; }
+  .dl-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .dl-title { font-family: 'Fraunces', serif; font-weight: 600; font-size: 21px; color: #f4f4f4; letter-spacing: -0.01em; }
+  .dl-sub { font-size: 11.5px; color: #8a8a94; margin-top: 3px; }
+  .dl-run { display: inline-flex; align-items: center; gap: 9px; background: rgba(63,214,140,0.13); color: #55e09d; border: 1px solid rgba(63,214,140,0.32); border-radius: 8px; padding: 9px 15px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .dl-run i { width: 7px; height: 7px; border-radius: 50%; background: #3fd68c; box-shadow: 0 0 8px #3fd68c; animation: dlPulse 1.2s ease-in-out infinite; }
+  @keyframes dlPulse { 0%,100% { opacity: 1; } 50% { opacity: 0.32; } }
+  .dl-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 10px; }
+  .dl-card { background: #1a1a20; border: 1px solid #26262e; border-radius: 8px; padding: 14px; }
+  .dl-k { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.09em; color: #6f6f7a; margin-bottom: 9px; }
+  .dl-v { font-family: 'Fraunces', serif; font-size: 27px; font-weight: 600; color: #f4f4f4; line-height: 1; font-variant-numeric: tabular-nums; transition: color 0.25s; }
+  .dl-v.green { color: #55e09d; } .dl-v.blue { color: #6ba6ff; } .dl-v.red { color: #ff7676; }
+  .dl-v.flash { color: #fff; }
+  .dl-sm { font-size: 10px; color: #8a8a94; margin-top: 9px; font-family: 'JetBrains Mono', monospace; }
+  .dl-recent { margin-top: 14px; background: #1a1a20; border: 1px solid #26262e; border-radius: 8px; padding: 12px 14px; }
+  .dl-recent-h { display: flex; justify-content: space-between; font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.09em; color: #6f6f7a; margin-bottom: 6px; }
+  .dl-call { display: grid; grid-template-columns: 66px 1fr 96px 48px; gap: 10px; align-items: center; padding: 7px 0; border-top: 1px solid #22222a; font-size: 11px; animation: dlRowIn 0.4s ease; }
+  @keyframes dlRowIn { from { opacity: 0; transform: translateY(-5px); } }
+  .dl-call .t { color: #8a8a94; font-family: 'JetBrains Mono', monospace; font-size: 10px; }
+  .dl-call .ph { color: #e6e6ec; font-family: 'JetBrains Mono', monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dl-o { font-size: 9.5px; padding: 3px 8px; border-radius: 5px; white-space: nowrap; display: inline-block; }
+  .dl-o.conn { background: rgba(63,214,140,0.13); color: #55e09d; }
+  .dl-o.qual { background: rgba(66,209,200,0.14); color: #64dfd7; }
+  .dl-o.vm { background: rgba(232,195,65,0.13); color: #e8c341; }
+  .dl-o.na { background: rgba(160,160,172,0.14); color: #a8a8b2; }
+  .dl-o.dnc { background: rgba(255,91,91,0.14); color: #ff7676; }
+  .dl-call .d { color: #8a8a94; font-family: 'JetBrains Mono', monospace; font-size: 10px; text-align: right; }
+  .dl-embed-cap { font-size: 11px; color: var(--ink-mute); margin-top: 12px; max-width: 640px; line-height: 1.5; }
+  @media (max-width: 640px) {
+    .dl-grid { grid-template-columns: 1fr 1fr; }
+    .dl-call { grid-template-columns: 54px 1fr 84px; }
+    .dl-call .d { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="#top">saad<span class="dot">.</span></a>
+    <nav class="header-nav">
+      <a href="#map">Overview</a>
+      <a href="#ai">AI Systems</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="eyebrow">Portfolio — Saad Shoaib — Lahore, PK</div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1>AI agents that <em>do the work.</em></h1>
+        <p class="hero-deck">I design and ship AI &amp; automation systems end to end — voice AI that makes thousands of calls a day, trading pipelines that read the news in real time, and multi-agent assistants that run real operations. This page is the full index of that work, with the real numbers.</p>
+        <div class="hero-roles">
+          <span class="role-chip">AI Automation Engineer</span>
+          <span class="role-chip">Voice AI Developer</span>
+          <span class="role-chip">LLM / RAG Engineer</span>
+          <span class="role-chip">n8n Specialist</span>
+          <span class="role-chip">Solutions Architect</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="saad.png" alt="Saad Shoaib" width="634" height="634">
+        <figcaption><span><b>fig. 01</b> — the author</span><span>Lahore, PK</span></figcaption>
+      </figure>
+    </div>
+    <div class="hero-meta">
+      <div class="meta-item"><div class="label">AI systems indexed</div><div class="value">6</div></div>
+      <div class="meta-item"><div class="label">Production n8n workflows</div><div class="value">60+</div></div>
+      <div class="meta-item"><div class="label">LLMs in production</div><div class="value">GPT · Claude · Gemini</div></div>
+      <div class="meta-item"><div class="label">Markets served</div><div class="value">US · UAE · PK</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TOC ═══ -->
+<section class="toc">
+  <div class="container">
+    <div class="toc-title">Index of Work</div>
+    <div class="toc-grid">
+      <a class="toc-item" href="#map"><span class="toc-num">00</span><span class="toc-text">The Map &amp; The Numbers<small>Where the systems sit, and what they measured</small></span></a>
+      <a class="toc-item" href="#ai"><span class="toc-num">01</span><span class="toc-text">AI &amp; Automation Systems<small>Voice agents, trading pipelines, multi-agent orchestration — 6 systems</small></span></a>
+      <a class="toc-item" href="#contact"><span class="toc-num">02</span><span class="toc-text">Work With Me<small>Contact, availability, links</small></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 00 MAP & NUMBERS ═══ -->
+<section class="chapter" id="map">
+  <div class="container">
+    <div class="chapter-num">Chapter 00 — Orientation</div>
+    <h2 class="chapter-title">The map &amp; <em>the numbers.</em></h2>
+    <p class="chapter-deck">Six AI systems, plotted by what they run on and how far they went. Every dot is clickable — and every number below came from a real project, not a landing page.</p>
+
+    <div class="quad-wrap reveal">
+      <svg class="quad-svg" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Positioning map of five work areas">
+        <!-- grid -->
+        <g>
+          <line class="gridline" x1="150" y1="120" x2="150" y2="500"/>
+          <line class="gridline" x1="250" y1="120" x2="250" y2="500"/>
+          <line class="gridline" x1="350" y1="120" x2="350" y2="500"/>
+          <line class="gridline" x1="550" y1="120" x2="550" y2="500"/>
+          <line class="gridline" x1="650" y1="120" x2="650" y2="500"/>
+          <line class="gridline" x1="750" y1="120" x2="750" y2="500"/>
+          <line class="gridline" x1="80" y1="185" x2="820" y2="185"/>
+          <line class="gridline" x1="80" y1="245" x2="820" y2="245"/>
+          <line class="gridline" x1="80" y1="375" x2="820" y2="375"/>
+          <line class="gridline" x1="80" y1="435" x2="820" y2="435"/>
+        </g>
+        <!-- axes -->
+        <line class="axis" x1="80" y1="310" x2="820" y2="310"/>
+        <line class="axis" x1="450" y1="100" x2="450" y2="520"/>
+        <!-- axis labels -->
+        <text class="axis-label" x="450" y="72" text-anchor="middle">↑ SHIPPED &amp; RUNNING</text>
+        <text class="axis-label" x="450" y="558" text-anchor="middle">SCOPED &amp; PROPOSED ↓</text>
+        <text class="axis-label" x="80" y="296" text-anchor="start">← VOICE</text>
+        <text class="axis-label" x="820" y="296" text-anchor="end">DATA &amp; LLM →</text>
+
+        <!-- AI Outbound Dialer — flagship -->
+        <a href="#ai"><g class="quad-dot">
+          <circle class="halo" cx="245" cy="190" r="60" fill="#f05423" opacity="0.16"/>
+          <circle cx="245" cy="190" r="36" fill="#f05423" opacity="0.25"/>
+          <circle class="core" cx="245" cy="190" r="15" fill="#f05423"/>
+          <text class="dot-title hot" x="245" y="110" text-anchor="middle">AI OUTBOUND DIALER</text>
+          <text class="dot-caption" x="245" y="272" text-anchor="middle">voice agent · 12.5× a human team</text>
+        </g></a>
+
+        <!-- StockBot -->
+        <a href="#ai"><g class="quad-dot">
+          <circle class="halo" cx="655" cy="180" r="46" fill="#6fa08b" opacity="0.16"/>
+          <circle class="core" cx="655" cy="180" r="13" fill="#6fa08b"/>
+          <text class="dot-title" x="655" y="128" text-anchor="middle">StockBot</text>
+          <text class="dot-caption" x="655" y="238" text-anchor="middle">news trading pipeline</text>
+        </g></a>
+
+        <!-- Xavier ops agent -->
+        <a href="#ai"><g class="quad-dot">
+          <circle class="halo" cx="600" cy="270" r="40" fill="#e0a44c" opacity="0.15"/>
+          <circle class="core" cx="600" cy="270" r="12" fill="#e0a44c"/>
+          <text class="dot-title" x="600" y="300" text-anchor="middle">Xavier</text>
+          <text class="dot-caption" x="600" y="318" text-anchor="middle">multi-agent ops manager</text>
+        </g></a>
+
+        <!-- Inner Council -->
+        <a href="#ai"><g class="quad-dot">
+          <circle class="halo" cx="330" cy="285" r="38" fill="#f2efe8" opacity="0.1"/>
+          <circle class="core" cx="330" cy="285" r="12" fill="#f2efe8"/>
+          <text class="dot-title" x="330" y="243" text-anchor="middle">Inner Council</text>
+          <text class="dot-caption" x="330" y="325" text-anchor="middle">zero-touch audio pipeline</text>
+        </g></a>
+
+        <!-- Voice AI SDR -->
+        <a href="#ai"><g class="quad-dot">
+          <circle class="halo" cx="250" cy="430" r="38" fill="#c98cff" opacity="0.14"/>
+          <circle class="core" cx="250" cy="430" r="12" fill="#c98cff"/>
+          <text class="dot-title" x="250" y="388" text-anchor="middle">Voice AI SDR</text>
+          <text class="dot-caption" x="250" y="470" text-anchor="middle">autonomous qualification</text>
+        </g></a>
+
+        <!-- Lingwa -->
+        <a href="#ai"><g class="quad-dot">
+          <circle class="halo" cx="650" cy="425" r="36" fill="#7fb0ff" opacity="0.14"/>
+          <circle class="core" cx="650" cy="425" r="11" fill="#7fb0ff"/>
+          <text class="dot-title" x="650" y="384" text-anchor="middle">Lingwa</text>
+          <text class="dot-caption" x="650" y="466" text-anchor="middle">multilingual RAG chatbot</text>
+        </g></a>
+      </svg>
+      <div class="quad-legend">
+        <a href="#ai"><span class="legend-dot" style="background:#f05423"></span>AI Outbound Dialer — the flagship, shipped</a>
+        <a href="#ai"><span class="legend-dot" style="background:#6fa08b"></span>StockBot — real-time news trading</a>
+        <a href="#ai"><span class="legend-dot" style="background:#e0a44c"></span>Xavier — multi-agent operations</a>
+        <a href="#ai"><span class="legend-dot" style="background:#f2efe8"></span>Inner Council — zero-touch audio</a>
+        <a href="#ai"><span class="legend-dot" style="background:#c98cff"></span>Voice AI SDR &amp; Lingwa — architected</a>
+      </div>
+    </div>
+
+    <div class="bignum-grid">
+      <div class="bignum reveal"><div class="n count">43,220</div><div class="l">outbound calls analyzed to design the AI dialer's economics</div><div class="src">AI Outbound Dialer</div></div>
+      <div class="bignum reveal"><div class="n count">12.5<em>×</em></div><div class="l">projected call volume vs the 5-person human team it augments</div><div class="src">AI Outbound Dialer</div></div>
+      <div class="bignum reveal"><div class="n count">60<em>s</em></div><div class="l">newswire polling — headline to a scored trade signal</div><div class="src">StockBot</div></div>
+      <div class="bignum reveal"><div class="n count">200–500</div><div class="l">outbound calls per day designed for the autonomous voice SDR</div><div class="src">Voice AI SDR</div></div>
+      <div class="bignum reveal"><div class="n count">19</div><div class="l">node zero-touch pipeline: payment to personalized audio, no human</div><div class="src">Inner Council</div></div>
+      <div class="bignum reveal"><div class="n count">60<em>+</em></div><div class="l">production n8n workflows built, deployed, and documented</div><div class="src">Across all systems</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 01 AI & AUTOMATION ═══ -->
+<section class="chapter alt" id="ai">
+  <div class="container">
+    <div class="chapter-num">Chapter 01 — Six Systems</div>
+    <h2 class="chapter-title">AI &amp; Automation <em>Systems</em></h2>
+    <p class="chapter-deck">Voice agents that qualify leads on live phone calls. Pipelines that read financial news and score trades in minutes. Multi-agent assistants running real operations. Built with n8n, LangChain, and whichever LLM fits the task.</p>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.1</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">AI Outbound Dialer <span class="badge shipped">Deployed</span></h3>
+          <div class="proj-meta">MaxoBiz / SysMD — US Medical Billing &amp; RCM · <b>2026</b> · Sugar Land, TX</div>
+        </div>
+        <div class="proj-roles"><span>AI Engineer</span><span>Solutions Architect</span></div>
+      </div>
+      <p class="proj-desc">A medical billing company's five human cold-callers could reach ~2,250 conversations a month. I analyzed three months of their call data, then designed and built a self-hosted AI dialer that does the same qualification work at <strong>12.5× the volume for roughly 1/8th the cost per connect</strong>.</p>
+      <ul class="proj-points">
+        <li>Built the voice agent <strong>"Alex"</strong> on Vapi — Deepgram Flux STT, Claude Haiku 4.5 reasoning, ElevenLabs voice — with full system prompt, objection handling, voicemail detection, and structured-output JSON for every call.</li>
+        <li>Engineered the dialing backbone in n8n: atomic lead-claiming, TCPA call-hour checks per US timezone, DNC exclusion, idempotent webhooks, and a full lead state machine (raw → queued → calling → qualified/DNC).</li>
+        <li>Built the ops dashboard in Flask + PostgreSQL 16: KPIs, call transcripts with recordings and itemized per-call cost, xlsx lead upload, one-click campaign start. Deployed via Docker Compose + Cloudflare Tunnel.</li>
+        <li>Added a weekly n8n pipeline that ingests the CMS NPPES registry — downloads, filters Entity Type 2 providers, and emails fresh lead files to the team automatically.</li>
+      </ul>
+
+      <div class="dl-embed">
+        <div class="dl-embed-label">The ops dashboard — live, simulated</div>
+        <div class="dl-window">
+          <div class="dl-head">
+            <div>
+              <div class="dl-title">Dashboard</div>
+              <div class="dl-sub">Good morning, Saad Shoaib — here's how the dialer is doing.</div>
+            </div>
+            <div class="dl-run"><i></i><span>Calling — 10 lines live</span></div>
+          </div>
+          <div class="dl-grid">
+            <div class="dl-card"><div class="dl-k">Calls Today</div><div class="dl-v" id="dl-today">0</div><div class="dl-sm">Cost: $<span id="dl-cost-today">0.00</span></div></div>
+            <div class="dl-card"><div class="dl-k">Calls This Week</div><div class="dl-v" id="dl-week">3,184</div><div class="dl-sm">Cost: $<span id="dl-cost-week">349.12</span></div></div>
+            <div class="dl-card"><div class="dl-k">Calls This Month</div><div class="dl-v" id="dl-month">11,470</div><div class="dl-sm">Cost: $<span id="dl-cost-month">1,284.55</span></div></div>
+            <div class="dl-card"><div class="dl-k">Qualified (7d)</div><div class="dl-v green" id="dl-qual">0</div><div class="dl-sm">Upcoming callbacks: <span id="dl-cb">0</span></div></div>
+          </div>
+          <div class="dl-grid">
+            <div class="dl-card"><div class="dl-k">Total Leads</div><div class="dl-v" id="dl-total">9,599</div></div>
+            <div class="dl-card"><div class="dl-k">Uncalled</div><div class="dl-v blue" id="dl-uncalled">9,599</div></div>
+            <div class="dl-card"><div class="dl-k">Called</div><div class="dl-v" id="dl-called">0</div></div>
+            <div class="dl-card"><div class="dl-k">DNC</div><div class="dl-v red" id="dl-dnc">0</div></div>
+          </div>
+          <div class="dl-recent">
+            <div class="dl-recent-h"><span>Recent Calls — live</span><span id="dl-live-count">0 today</span></div>
+            <div id="dl-calls"></div>
+          </div>
+        </div>
+        <div class="dl-embed-cap">Recreation of the live AI dialer ops dashboard — figures simulated for illustration; leads flow uncalled → called, cost accrues per connect, and outcomes stream in as the voice agent works the list.</div>
+      </div>
+
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">12.5×</div><div class="stat-label">projected call volume vs 5-person human team</div></div>
+        <div class="stat"><div class="stat-value">$0.25</div><div class="stat-label">per connected call, vs $0.89–1.11 human</div></div>
+        <div class="stat"><div class="stat-value">43,220</div><div class="stat-label">baseline calls analyzed (3 months, 16% answer rate)</div></div>
+        <div class="stat"><div class="stat-value">~8,000</div><div class="stat-label">dials per day at 10 concurrent calls</div></div>
+      </div>
+      <div class="stack-tags"><span>Vapi</span><span>Claude Haiku 4.5</span><span>Deepgram</span><span>ElevenLabs</span><span>n8n</span><span>Flask</span><span>PostgreSQL 16</span><span>Docker</span><span>Twilio</span><span>Cloudflare Tunnel</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.2</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">StockBot — Biotech Catalyst Trading System <span class="badge shipped">v2.0 Delivered</span></h3>
+          <div class="proj-meta">T-Zone (Esports-Tzone) — Dubai · <b>2025–2026</b></div>
+        </div>
+        <div class="proj-roles"><span>System Architect</span><span>Automation Engineer</span><span>Technical Writer</span></div>
+      </div>
+      <p class="proj-desc">A real-time decision-support system that watches biotech newswires, detects market catalysts (FDA approvals, trial results, M&amp;A), and produces AI trade recommendations within minutes of a press release — targeting low-float microcap stocks where catalysts move prices fast.</p>
+      <ul class="proj-points">
+        <li>Built a <strong>5-stage pipeline across ~12 n8n workflows</strong>: 1-minute RSS polling of PRNewswire / GlobeNewswire / BusinessWire with GUID dedup and regex ticker extraction → FinBERT sentiment analysis → event classification → trade eligibility via Alpaca quote spreads → VWAP ±1σ/±2σ bands + Gemini BUY/HOLD/AVOID scoring with rule-based fallback.</li>
+        <li>Added an AI ticker-correction workflow: 70–80% of tickers validate instantly, the ambiguous 20–30% get corrected by Gemini (e.g., medical acronym HLHS → actual ticker LGVN).</li>
+        <li>Engineered the trade filters: relative volume ≥ 4.0 in the first 5 minutes, spread tiers ≤0.30% preferred / ≤0.80% acceptable, sentiment confidence ≥ 0.55.</li>
+        <li>Wrote a 1,800-line setup guide, full technical documentation, and an honest production-limitations report for the client; production deploy on Ubuntu with Docker, Nginx, and HTTPS.</li>
+      </ul>
+
+      <div class="sb-embed">
+        <div class="sb-embed-label">The dashboard — live feed, simulated</div>
+        <div class="dash-window">
+          <div class="dash-top">
+            <div class="dash-search">🔍 Search by title, content, or ticker…</div>
+            <div class="dash-filter">All Sources ▾</div>
+            <div class="dash-filter">All Decisions ▾</div>
+            <div class="dash-filter">All Sentiment ▾</div>
+          </div>
+          <div class="dash-count">Showing <b id="sb-dash-n">0</b> items — streaming</div>
+          <div class="dash-head"><span>Published</span><span>Source</span><span>Title</span><span>Event</span><span>Sentiment</span><span>Decision</span></div>
+          <div id="sb-dash-rows"></div>
+        </div>
+        <div class="sb-embed-cap">Recreation of the production news dashboard — headlines simulated for illustration; columns, event classes and decision logic mirror the real system.</div>
+      </div>
+
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">60s</div><div class="stat-label">news polling cadence, press release to scored trade in ~5 min</div></div>
+        <div class="stat"><div class="stat-value">~12</div><div class="stat-label">n8n workflows across 5 pipeline stages</div></div>
+        <div class="stat"><div class="stat-value">7</div><div class="stat-label">catalyst event classes (FDA, trials, M&amp;A, financing…)</div></div>
+        <div class="stat"><div class="stat-value">2</div><div class="stat-label">major versions delivered with formal docs</div></div>
+      </div>
+      <div class="stack-tags"><span>n8n</span><span>FinBERT</span><span>Google Gemini</span><span>Alpaca Markets</span><span>HuggingFace</span><span>Docker</span><span>Nginx</span><span>Supabase/PostgreSQL</span><span>Telegram/Discord APIs</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.3</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Voice AI SDR for Compliance Sales <span class="badge scoped">Architected</span></h3>
+          <div class="proj-meta">Shufti — AML Watcher (Identity Verification / AML) · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Solutions Architect</span><span>Proposal Author</span></div>
+      </div>
+      <p class="proj-desc">Designed a fully autonomous outbound voice-AI SDR system for an AML compliance product — lead qualification, scoring, calendar booking, and CRM sync with zero human touch — delivered as an enterprise proposal with a week-by-week engineering plan.</p>
+      <ul class="proj-points">
+        <li>Architected the full stack: Vapi/Retell voice layer with compliance guardrails and acoustic voicemail detection, a weighted BANT qualification engine scoring leads in real time, atomic calendar-slot arbitration, and a bidirectional CRM webhook mesh with idempotency keys and replay logic.</li>
+        <li>Specced the QA and launch program: 50–100 scripted test scenarios, A/B testing framework, guardrail hardening, and a one-week hypercare window.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">200–500</div><div class="stat-label">outbound calls/day designed capacity</div></div>
+        <div class="stat"><div class="stat-value">&lt;500ms</div><div class="stat-label">target voice latency</div></div>
+        <div class="stat"><div class="stat-value">50–70%</div><div class="stat-label">projected SDR workload reduction</div></div>
+        <div class="stat"><div class="stat-value">6–7 wks</div><div class="stat-label">delivery plan, phase by phase</div></div>
+      </div>
+      <div class="stack-tags"><span>Vapi / Retell</span><span>GPT-4 class LLMs</span><span>Salesforce / HubSpot</span><span>Cal.com</span><span>Twilio</span><span>n8n / Make</span><span>RAG knowledge base</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.4</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Inner Council — AI Audio Product Pipeline <span class="badge shipped">Shipped</span></h3>
+          <div class="proj-meta">Inner Council (Freelance Client) · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Automation Engineer</span></div>
+      </div>
+      <p class="proj-desc">A paid product that runs itself: a customer pays via Stripe, and minutes later receives a personalized AI life-coaching audio — script written by GPT-4o, voiced by ElevenLabs, mixed with music, and delivered by email. <strong>Zero human touch from payment to delivery.</strong></p>
+      <ul class="proj-points">
+        <li>Built the 19-node n8n pipeline: Stripe webhook → 14 intake fields extracted → GPT-4o writes the coaching script with an engineered prompt structure → ElevenLabs TTS → AWS S3 → Creatomate mixes voice with a looped music bed at 12% volume → Google Sheets order log → branded SendGrid delivery email.</li>
+        <li>Added a separate error-trigger workflow that alerts the owner with the failed node, error message, and refund note — so failures never silently eat an order.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">19</div><div class="stat-label">nodes, payment to inbox, fully unattended</div></div>
+        <div class="stat"><div class="stat-value">$27–147</div><div class="stat-label">product tiers automated (3 to 20-minute audios)</div></div>
+        <div class="stat"><div class="stat-value">6×5</div><div class="stat-label">voice options × music tracks handled dynamically</div></div>
+      </div>
+      <div class="stack-tags"><span>n8n</span><span>Stripe</span><span>GPT-4o</span><span>ElevenLabs</span><span>AWS S3</span><span>Creatomate</span><span>SendGrid</span><span>Google Sheets</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.5</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Xavier — AI Operations Manager <span class="badge shipped">Deployed</span></h3>
+          <div class="proj-meta">Event-Operations Client · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>AI Agent Developer</span></div>
+      </div>
+      <p class="proj-desc">A conversational operations manager for an events team: staff talk to Xavier in plain language, and it creates tasks, updates them, sends emails, and writes management reports — all against a live Notion workspace.</p>
+      <ul class="proj-points">
+        <li>Built 5 n8n workflows (~42 nodes): a Gemini intent classifier routes each message to one of four LangChain agents — Task Creator, Notion Updater, Report Generator, Mail Sender — backed by reusable sub-workflows with defensive payload validation.</li>
+        <li>Scheduled intelligence: daily 9am priority digests and Friday weekly reports (accomplishments, roadblocks with inferred blockers, strategic goals) generated automatically from Notion data.</li>
+        <li>Later sanitized and productized it as the "MiniBox Notion Operations Assistant" template for the n8n creators marketplace.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">5</div><div class="stat-label">workflows, 4 routed AI agents</div></div>
+        <div class="stat"><div class="stat-value">9</div><div class="stat-label">operational workstreams managed (finance, logistics, sponsorships…)</div></div>
+        <div class="stat"><div class="stat-value">2</div><div class="stat-label">scheduled AI reports — daily and weekly</div></div>
+      </div>
+      <div class="stack-tags"><span>n8n</span><span>Google Gemini</span><span>LangChain agents</span><span>Notion API</span><span>Gmail API</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.6</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Lingwa — Culturally-Aware Healthcare Chatbot <span class="badge scoped">Scoped</span></h3>
+          <div class="proj-meta">Australian Healthcare Platform (via UK) · <b>2026</b> · with partner Sufi</div>
+        </div>
+        <div class="proj-roles"><span>Technical Consultant</span><span>AI Architect</span></div>
+      </div>
+      <p class="proj-desc">Scoped the AI architecture for a multilingual healthcare chatbot that doesn't just translate — it adapts tone by age, gender, and cultural respect-register (formal address for elders, appropriate registers per language), as a module of a production Australian healthcare platform.</p>
+      <ul class="proj-points">
+        <li>Led the technical scoping call: RAG over LangChain with vector search, a <strong>self-hosted fine-tuned open-source model (Gemma/DeepSeek) on GCP Vertex AI</strong> — because Australian data-sovereignty rules bar external AI APIs entirely.</li>
+        <li>Designed for 9 languages rolling out one at a time (Arabic and Urdu first), delivered as a standalone Kubernetes microservice consumed by web and mobile teams.</li>
+        <li>Built a Whisper transcription + custom HTML transcript-viewer tool to process and present the meeting itself.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">9</div><div class="stat-label">languages in rollout plan</div></div>
+        <div class="stat"><div class="stat-value">100%</div><div class="stat-label">data residency in Australia — no external AI APIs</div></div>
+      </div>
+      <div class="stack-tags"><span>GCP Vertex AI</span><span>LangChain</span><span>RAG</span><span>Gemma / DeepSeek</span><span>Kubernetes</span><span>Whisper</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="contact chapter" id="contact" style="border-bottom:none;">
+  <div class="container">
+    <div class="chapter-num">Chapter 02 — Work With Me</div>
+    <h2>Have an AI system that <em>should exist</em> but doesn't?</h2>
+    <p class="hero-deck">I take on AI &amp; automation work — voice agents, LLM pipelines, and the systems around them — as an engineer, architect, or end-to-end consultant. The fastest way to find out if I can help is to ask.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© 2026 Saad Shoaib</span>
+    <span>Lahore, Pakistan — Working Worldwide</span>
+  </div>
+</footer>
+
+<script>
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Chapter headers get scroll-reveal automatically
+  document.querySelectorAll('.chapter-num, .chapter-title, .chapter-deck').forEach(el => el.classList.add('reveal'));
+
+  // Count-up animation: parses "43,220", "12.5×", "$0.25", "PKR 900K", "~8,000" etc.
+  function animateCount(el) {
+    const raw = el.textContent;
+    const m = raw.match(/^([^0-9]*)([0-9][0-9,]*(?:\.[0-9]+)?)([\s\S]*)$/);
+    if (!m) return;
+    const prefix = m[1], suffix = m[3];
+    const numStr = m[2].replace(/,/g, '');
+    const target = parseFloat(numStr);
+    if (!isFinite(target) || target === 0) return;
+    const decimals = (numStr.split('.')[1] || '').length;
+    const useCommas = m[2].includes(',');
+    const fmt = v => {
+      let s = v.toFixed(decimals);
+      if (useCommas) {
+        const p = s.split('.');
+        p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+        s = p.join('.');
+      }
+      return s;
+    };
+    if (reducedMotion) { el.textContent = prefix + fmt(target) + suffix; return; }
+    const dur = 1300, t0 = performance.now();
+    let done = false;
+    const tick = () => {
+      if (done) return;
+      const p = Math.min(1, (performance.now() - t0) / dur);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = prefix + fmt(target * eased) + suffix;
+      if (p < 1) requestAnimationFrame(tick); else done = true;
+    };
+    requestAnimationFrame(tick);
+    // Guarantee the final value even if rAF is throttled (background tabs)
+    setTimeout(() => { if (!done) { done = true; el.textContent = prefix + fmt(target) + suffix; } }, dur + 200);
+  }
+
+  // Big numbers keep their accent <em> suffix — animate only the text node
+  function animateBignum(el) {
+    const em = el.querySelector('em');
+    if (!em) { animateCount(el); return; }
+    const textNode = el.firstChild;
+    const holder = document.createElement('span');
+    holder.textContent = textNode.textContent;
+    el.replaceChild(holder, textNode);
+    animateCount(holder);
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('visible');
+      e.target.querySelectorAll('.stat-value').forEach(animateCount);
+      if (e.target.classList.contains('bignum')) animateBignum(e.target.querySelector('.n'));
+      if (e.target.classList.contains('quad-wrap')) {
+        e.target.querySelectorAll('.quad-dot').forEach(d => d.classList.add('visible'));
+      }
+      observer.unobserve(e.target);
+    });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.project, .reveal, .bignum').forEach(el => observer.observe(el));
+
+  // Hero meta counters run right after the load animation
+  setTimeout(() => document.querySelectorAll('.hero-meta .value').forEach(animateCount), reducedMotion ? 0 : 500);
+
+  /* StockBot live dashboard — streaming feed */
+  (function () {
+    const rows = document.getElementById('sb-dash-rows');
+    const nEl = document.getElementById('sb-dash-n');
+    if (!rows) return;
+    const srcs = ['GlobeNewswire', 'PRNewswire', 'BusinessWire'];
+    const items = [
+      ['Axterra Bio Reports Positive Topline Results from Phase 2 Dermatitis Trial', 'Phase 2', 'b-ph', 'Positive 84%', 'b-pos', 'PROCEED', 'proceed'],
+      ['Nuvarel Therapeutics Announces Additional Close of Series B Financing', 'Financing', 'b-fin', 'Positive 69%', 'b-pos', 'DROP', 'drop'],
+      ['Cytobright and Halden Pharma Announce Strategic Collaboration', 'Partnership', 'b-pa', 'Neutral 65%', 'b-neu', 'DROP', 'drop'],
+      ['Veltrix Receives FDA Fast Track Designation for VTX-201', 'FDA', 'b-fda', 'Positive 88%', 'b-pos', 'PROCEED', 'proceed'],
+      ['Orphex Initiates Phase 2 ILLUMINA-1 Trial in Bipolar Depression', 'Phase 2', 'b-ph', 'Neutral 72%', 'b-neu', 'DROP', 'drop'],
+      ['Genyra Signs Exclusive License for DNA Construction Platform', 'Other', 'b-oth', 'Positive 53%', 'b-pos', 'DROP', 'drop'],
+      ['Primvane Therapeutics Announces Termination of Promotion Agreement', 'Partnership', 'b-pa', 'Neutral 61%', 'b-neu', 'PROCEED', 'proceed'],
+      ['Bavarix Nordic — Transactions in Connection with Buy-Back Program', '—', '', '—', '', '—', 'pend'],
+    ];
+    let count = 0, mins = 0;
+    function addRow() {
+      const it = items[count % items.length];
+      count++; mins += 1 + Math.floor(Math.random() * 3);
+      const row = document.createElement('div');
+      row.className = 'dash-row ' + it[6];
+      const evt = it[1] === '—' ? '<span style="color:#5f5f6a">—</span>' : '<span class="sbadge ' + it[2] + '">' + it[1] + '</span>';
+      const sent = it[3] === '—' ? '<span style="color:#5f5f6a">—</span>' : '<span class="sbadge ' + it[4] + '">' + it[3] + '</span>';
+      const dec = it[5] === '—' ? '<span style="color:#5f5f6a">—</span>' : '<span class="sbadge ' + (it[6] === 'proceed' ? 'b-go">✓ ' : 'b-no">✕ ') + it[5] + '</span>';
+      row.innerHTML = '<span class="time">' + mins + ' min ago<br>Jul 10</span>' +
+        '<span class="src"><span class="sbadge b-src">' + srcs[count % 3] + '</span></span>' +
+        '<span class="title">' + it[0] + '</span>' +
+        '<span class="evt">' + evt + '</span>' +
+        '<span>' + sent + '</span>' +
+        '<span>' + dec + '</span>';
+      rows.prepend(row);
+      while (rows.children.length > 6) rows.removeChild(rows.lastChild);
+      nEl.textContent = count;
+    }
+    for (let i = 0; i < 6; i++) addRow();
+    if (!reducedMotion) {
+      let running = false;
+      setInterval(() => { if (running && !document.hidden) addRow(); }, 2600);
+      new IntersectionObserver(es => es.forEach(e => { running = e.isIntersecting; }), { threshold: 0.1 })
+        .observe(rows.closest('.sb-embed'));
+    }
+  })();
+
+  /* AI Dialer live ops dashboard — simulated engine */
+  (function () {
+    const $ = id => document.getElementById(id);
+    const calls = $('dl-calls');
+    if (!calls) return;
+    const cities = ['Houston TX','Avon CT','Phoenix AZ','Tampa FL','Denver CO','Columbus OH','Sugar Land TX','Meriden CT','Austin TX','Newark NJ','Miami FL','Boise ID','Dallas TX','Reno NV','Akron OH'];
+    const outcomes = [['Connected','conn',0.34],['Voicemail','vm',0.24],['No answer','na',0.22],['Qualified ✓','qual',0.12],['DNC','dnc',0.08]];
+    let today = 0, called = 0, qualified = 0, dnc = 0, cb = 0, cost = 0;
+    let totalLeads = 9599, batches = 0;
+    const weekBase = 3184, monthBase = 11470, weekCostBase = 349.12, monthCostBase = 1284.55;
+    let clock = 9 * 3600 + 14 * 60 + 7;
+    const fmt = n => n.toLocaleString();
+    const money = n => n.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const pad = n => String(n).padStart(2, '0');
+    function pick() { let r = Math.random(), a = 0; for (const o of outcomes) { a += o[2]; if (r <= a) return o; } return outcomes[0]; }
+    function phone() { return '+1 (' + (200 + Math.floor(Math.random() * 799)) + ') ' + (200 + Math.floor(Math.random() * 799)) + '-' + String(Math.floor(Math.random() * 9999)).padStart(4, '0'); }
+    function flash(el) { el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 260); }
+    function paint() {
+      $('dl-today').textContent = fmt(today);
+      $('dl-called').textContent = fmt(called);
+      $('dl-uncalled').textContent = fmt(Math.max(0, totalLeads - called));
+      $('dl-qual').textContent = fmt(qualified);
+      $('dl-dnc').textContent = fmt(dnc);
+      $('dl-cb').textContent = cb;
+      $('dl-total').textContent = fmt(totalLeads);
+      $('dl-week').textContent = fmt(weekBase + today);
+      $('dl-month').textContent = fmt(monthBase + today);
+      $('dl-cost-today').textContent = money(cost);
+      $('dl-cost-week').textContent = money(weekCostBase + cost);
+      $('dl-cost-month').textContent = money(monthCostBase + cost);
+      $('dl-live-count').textContent = today + ' today';
+    }
+    function tick() {
+      const [label, cls] = pick();
+      today++; called++;
+      const connected = cls === 'conn' || cls === 'qual';
+      const dur = cls === 'na' ? 0 : 8 + Math.floor(Math.random() * 52);
+      cost += connected ? (dur / 60) * 0.124 + 0.014 : 0.02;
+      if (cls === 'qual') { qualified++; if (Math.random() < 0.5) cb++; }
+      if (cls === 'dnc') dnc++;
+      // leads coming in — periodic sync batch
+      if (today % 7 === 0) { const add = 20 + Math.floor(Math.random() * 55); totalLeads += add; batches++; flash($('dl-total')); flash($('dl-uncalled')); }
+      flash($('dl-today'));
+      paint();
+      clock += 3 + Math.floor(Math.random() * 7);
+      const h = Math.floor(clock / 3600), mn = Math.floor((clock % 3600) / 60), s = clock % 60;
+      const row = document.createElement('div');
+      row.className = 'dl-call';
+      row.innerHTML = '<span class="t">' + pad(h) + ':' + pad(mn) + ':' + pad(s) + '</span>' +
+        '<span class="ph">' + phone() + ' · ' + cities[Math.floor(Math.random() * cities.length)] + '</span>' +
+        '<span><span class="dl-o ' + cls + '">' + label + '</span></span>' +
+        '<span class="d">' + (dur ? dur + 's' : '—') + '</span>';
+      calls.prepend(row);
+      while (calls.children.length > 6) calls.removeChild(calls.lastChild);
+    }
+    // seed a starting state so it doesn't open empty
+    for (let i = 0; i < 6; i++) tick();
+    if (!reducedMotion) {
+      let running = false;
+      setInterval(() => { if (running && !document.hidden) tick(); }, 1900);
+      new IntersectionObserver(es => es.forEach(e => { running = e.isIntersecting; }), { threshold: 0.1 })
+        .observe(calls.closest('.dl-embed'));
+    }
+  })();
+</script>
+
+</body>
+</html>
